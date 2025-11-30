@@ -1,0 +1,121 @@
+/* Global */
+body, html, .App {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f3f4f6;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #4b0082, #6a0dad);
+  padding: 20px 0;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 700px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, select, textarea {
+  width: 90%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 8px auto;
+  display: block;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  background: #4b0082;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Login Page */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Cart Page */
+.cart-page {
+  padding: 20px;
+}
+
+.cart-item {
+  background: #fff;
+  padding: 18px;
+  width: 90%;
+  margin: 10px auto;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Payment Section */
+.payment-section {
+  margin-top: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 92%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.payment-section select {
+  width: 60%;
+}
+
+/* Success Page */
+.success-page {
+  padding: 40px;
+}
+
+/* Admin List Items */
+.admin-service-item,
+.job-item {
+  background: #ffffff;
+  padding: 12px;
+  margin: 10px auto;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Professional Dashboard */
+.status-controls button {
+  margin: 5px;
+}
+
+/* Feedback Section */
+.feedback-section {
+  margin-top: 20px;
+}
